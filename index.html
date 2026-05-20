@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Dinghy Home — Privacy Policy</title>
+<style>
+  :root { color-scheme: light; }
+  body {
+    margin: 0; padding: 0;
+    background: #f5f7fa; color: #1a2530;
+    font-family: -apple-system, system-ui, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 48px 24px 96px; }
+  h1 { font-size: 28px; margin: 0 0 4px; }
+  h2 { font-size: 18px; margin: 32px 0 8px; color: #016DE7; }
+  h3 { font-size: 15px; margin: 20px 0 4px; }
+  .updated { color: #6b7785; font-size: 13px; margin-bottom: 28px; }
+  .tldr {
+    background: #016DE7; color: #fff; padding: 16px 20px;
+    border-radius: 12px; font-weight: 600; margin: 20px 0 28px;
+  }
+  ul { padding-left: 20px; }
+  li { margin: 6px 0; }
+  code { background: #e6ebf1; padding: 1px 5px; border-radius: 4px; font-size: 0.9em; }
+  a { color: #016DE7; }
+  footer { margin-top: 48px; color: #6b7785; font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Privacy Policy — Dinghy Home</h1>
+  <div class="updated">Last updated: 22 April 2026</div>
+
+  <p>Dinghy Home (“the app”) is a small offline utility for sailors to save a
+  GPS pin at a dinghy landing and navigate back to it. This policy describes
+  what data the app handles and how.</p>
+
+  <div class="tldr">TL;DR: nothing leaves your phone. No accounts, no servers,
+  no analytics, no advertising.</div>
+
+  <h2>Data the app handles</h2>
+
+  <h3>On-device only</h3>
+  <ul>
+    <li><strong>Location (GPS coordinates).</strong> Used the moment you tap
+    “I Landed” to save a pin, and while you are on the FIND screen to measure
+    distance to the saved pin. The exact reading is written to a local
+    database on your phone.</li>
+    <li><strong>Compass heading (magnetometer).</strong> Read continuously on
+    the FIND screen to rotate the on-screen arrow toward the saved pin. The
+    heading is never stored.</li>
+    <li><strong>Photos you choose to attach.</strong> If you tap “Add Photo”
+    on the SAVED screen, the selected or captured image is copied into the
+    app’s private folder on your phone and its path stored alongside the
+    pin.</li>
+  </ul>
+
+  <h3>Data sent off-device</h3>
+  <ul>
+    <li><strong>Reverse geocoding.</strong> When a pin is saved, the app asks
+    the operating system’s built-in geocoder (Android Geocoder / Apple
+    CLGeocoder) to translate the coordinates into a place name for display on
+    the SAVED card. The coordinate is sent to that platform service and a
+    place name is returned. No other identifier leaves your device during
+    this lookup. Disable it by turning off network access while using the
+    app — the rest of the app still works.</li>
+  </ul>
+
+  <p>Nothing else is sent anywhere. There is no backend server, no analytics
+  SDK, no crash reporter, no advertising SDK, and no third-party tracker.</p>
+
+  <h2>Permissions</h2>
+  <ul>
+    <li><strong>Location</strong> — only “while using the app”. Used to save
+    your landing and measure distance as you walk back.</li>
+    <li><strong>Camera</strong> — only when you tap “Take Photo”. Optional.</li>
+    <li><strong>Photo library</strong> — only when you tap “Choose from
+    Library”. Optional.</li>
+  </ul>
+
+  <h2>Storage and retention</h2>
+  <p>Your landings and photos live in the app’s private storage on your phone.
+  They persist until you reset the current landing, remove a photo, or
+  uninstall the app. Uninstalling removes everything. We hold no copy.</p>
+
+  <h2>Third parties</h2>
+  <ul>
+    <li><strong>Google Play</strong> distributes the app and collects its own
+    install information (see Google’s Privacy Policy).</li>
+    <li><strong>Platform geocoder</strong> (above) receives the coordinate
+    during the reverse-geocoding lookup, governed by Google’s/Apple’s
+    policies.</li>
+  </ul>
+  <p>We do not share your data with any other third party, do not sell data,
+  and do not use your data for advertising.</p>
+
+  <h2>Children</h2>
+  <p>The app does not knowingly collect data from anyone, children included.
+  It is rated PEGI 3 / ESRB Everyone.</p>
+
+  <h2>Changes</h2>
+  <p>We will update the date above if this policy changes.</p>
+
+  <h2>Contact</h2>
+  <p>Questions? Email <a href="mailto:aisubscriptionsgpt@gmail.com">aisubscriptionsgpt@gmail.com</a>.</p>
+
+  <footer>Dinghy Home · Tidal Forge</footer>
+</div>
+</body>
+</html>
